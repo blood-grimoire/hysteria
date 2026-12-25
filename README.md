@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="Hysteria" width="280"></p>
+
 # Hysteria
 
 **Status:** PROPOSED — named and mapped
