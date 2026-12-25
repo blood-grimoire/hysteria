@@ -1,0 +1,5 @@
+Package {
+    name: "hysteria"
+    version: "0.1.0"
+    entry: "hysteria.main"
+}
